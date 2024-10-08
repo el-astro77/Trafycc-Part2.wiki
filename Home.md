@@ -71,7 +71,7 @@ A Docker container was created to contain all necessary software for the EC2 ser
 ## **Screenshots of the Deployment:**
 
 ### **Website Deployed on EC2:**
-![Deployed Website](http://ec2-54-166-236-149.compute-1.amazonaws.com/)
+[Deployed Website](http://ec2-54-166-236-149.compute-1.amazonaws.com/)
 
 
 ---
