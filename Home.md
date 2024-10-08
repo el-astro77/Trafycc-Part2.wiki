@@ -32,13 +32,13 @@ The website was deployed on an **Amazon EC2** instance running **Apache Web Serv
 ## **Screenshots**
 
 ### **Home Page Screenshot:**
-![Home Page](https://github.com/your-repo-path/images/Screenshot_Home.png)
+![Home Page](https://github.com/el-astro77/Trafycc-Part2/blob/main/assets/Homepage1.png?raw=true)
 
-### **Step-by-Step Section Screenshot:**
-![Step Section](https://github.com/your-repo-path/images/Screenshot_Step.png)
+### **About Us Screenshot**
+![About us](https://github.com/el-astro77/Trafycc-Part2/blob/main/assets/Aboutus.png?raw=true)
 
-### **Benefits Section Screenshot:**
-![Benefits Section](https://github.com/your-repo-path/images/Screenshot_Benefits.png)
+### **Contact Us Screenshot**
+![Contact Us](https://github.com/el-astro77/Trafycc-Part2/blob/main/assets/ContactUs.png?raw=true)
 
 ---
 
