@@ -68,9 +68,13 @@ A GitHub repository called **Trafycc-Part2** was created to hold the website’s
 ## **Docker Container:**
 A Docker container was created to contain all necessary software for the EC2 server and to host the static content of the website.
 
-## **Screenshots of the Deployment:**
+![image](https://github.com/user-attachments/assets/88af097a-3260-4313-a267-923056eec4ca)
+
 
 ### **Website Deployed on EC2:**
+
+![image](https://github.com/user-attachments/assets/dc58f2b0-840e-4c54-ab01-b142d5044163)
+
 [Deployed Website](http://ec2-54-166-236-149.compute-1.amazonaws.com/)
 
 
