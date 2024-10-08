@@ -37,19 +37,11 @@ When you reboot an EC2 instance:
 
 ### Effects of Rebooting
 
-- The instance remains on the same host computer[4].
-- It maintains its public DNS name, private IP address, and any data on its instance store volumes[4].
-- The public IPv4 address is retained if one was assigned to the instance[4].
-- Any Elastic IP addresses associated with the instance remain associated[4].
-- There is no new instance billing period started, unlike stopping and starting an instance[4].
-
-### Rebooting Process
-
-1. Log into the AWS account and access the EC2 console[6].
-2. Find the instance needing a reboot[6].
-3. Reboot the instance[6].
-
-For detailed steps, visit: [Reboot an EC2 Instance](https://www.cloud.northwestern.edu/resources/howtos/reboot-an-ec2-instance/)[6]
+- The instance remains on the same host computer.
+- It maintains its public DNS name, private IP address, and any data on its instance store volumes.
+- The public IPv4 address is retained if one was assigned to the instance.
+- Any Elastic IP addresses associated with the instance remain associated.
+- There is no new instance billing period started, unlike stopping and starting an instance.
 
 ### IP Address Considerations
 
@@ -60,38 +52,22 @@ If you want to publish a URL to the public and ensure it remains consistent, you
 
 ### Fees and Costs
 
-- Rebooting an instance does not incur additional charges[4].
+- Rebooting an instance does not incur additional charges.
 - Elastic IP addresses may involve costs:
   - AWS charges for all public IPv4 addresses, including Elastic IP addresses.
   - You are charged for Elastic IP addresses that are allocated to your account but not associated with an instance.
 
-## Amazon Machine Images (AMIs)
+### Learner Lab Environment
 
-An Amazon Machine Image (AMI) is an image that provides the software required to set up and boot an Amazon EC2 instance[1]. Key points about AMIs:
+In the AWS Academy Learner Lab environment:
 
-- AMIs are specific to region, operating system, processor architecture, root device type, and virtualization type[1].
-- You can launch multiple instances from a single AMI[1].
-- You can create an AMI from your Amazon EC2 instances and use it to launch instances with the same configuration[1].
-- AMIs can be copied to other AWS Regions and shared with other accounts[1].
-
-For more information, visit: [Amazon Machine Images in Amazon EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AMIs.html)[1]
-
-## EC2 Image Builder
-
-EC2 Image Builder is a fully managed AWS service that centralizes image management for both virtual machine and container workloads[2]. It offers:
-
-- Centralized image management for virtual machines and containers[2].
-- Integration of organization-specific configurations[2].
-- Security scanning of built images using Amazon Inspector[2].
-- Distribution of hardened images across accounts and regions[2].
-
-For a detailed overview and hands-on walkthrough, visit: [Centralize image administration using EC2 Image Builder](https://aws.amazon.com/blogs/mt/centralize-image-administration-for-virtual-machines-and-containers-using-ec2-image-builder/)[2]
+- EC2 instances are suspended at the end of a session and restart when you start the lab again.
+- You can monitor your spend using the information at the top of the lab interface.
+- The lab environment provides a temporary AWS account with certain restrictions and a limited budget.
+- While you can allocate and use Elastic IP addresses, it's important to be mindful of costs and release them when not in use.
 
 ## Resources
 
-- [Amazon Machine Images in Amazon EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AMIs.html)[1]
-- [Centralize image administration using EC2 Image Builder](https://aws.amazon.com/blogs/mt/centralize-image-administration-for-virtual-machines-and-containers-using-ec2-image-builder/)[2]
-- [Automate Image Creation in AWS with EC2 Image Builder (Video)](https://www.youtube.com/watch?v=K5d2VdByohs)[3]
-- [What happens when I reboot an EC2 instance?](https://stackoverflow.com/questions/637790/what-happens-when-i-reboot-an-ec2-instance)[4]
-- [Stop and start Amazon EC2 instances](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/Stop_Start.html)[5]
-- [Reboot an EC2 Instance](https://www.cloud.northwestern.edu/resources/howtos/reboot-an-ec2-instance/)[6]
+- [Exporting EC2 Instances](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ExportingEC2Instances.html)
+- [Instance Addressing](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-instance-addressing.html)
+- [Elastic IP Addresses](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/elastic-ip-addresses-eip.html)
